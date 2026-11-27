@@ -138,6 +138,19 @@
     }
   },
   {
+    "context": "ProjectPanel || GitPanel",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-l": "workspace::ActivatePaneRight"
+    }
+  },
+  {
+    "context": "AgentPanel || AgentPanel > Editor",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft"
+    }
+  },
+  {
     "context": "EmptyPane || SharedScreen || vim_mode == normal",
     "bindings": {
       "space r t": [
@@ -289,6 +302,7 @@
   {
     "context": "ThreadsSidebar",
     "bindings": {
+      "ctrl-l": "workspace::ActivatePaneRight",
       "ctrl-shift-n": "agents_sidebar::NewThreadInGroup"
     }
   },

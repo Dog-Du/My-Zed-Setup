@@ -30,7 +30,7 @@
   },
   "semantic_tokens": "off",
   "minimap": {
-    "show": "always",
+    "show": "never",
   },
   "show_edit_predictions": true,
   "diagnostics_max_severity": "all",
@@ -84,7 +84,6 @@
     "dock": "left",
   },
   "vim": {},
-  "ssh_connections": [],
   "buffer_font_family": "Menlo",
   "buffer_font_fallbacks": ["Symbols Nerd Font Mono"],
   "autosave": {
